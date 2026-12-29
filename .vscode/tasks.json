@@ -12,7 +12,7 @@
                 "-m",
                 "flask",
                 "--app",
-                "src.backend.application:APP",
+                "backend:APP",
                 "run",
                 "--debug",
                 "--port",
